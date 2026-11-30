@@ -22,7 +22,7 @@ export const cv = {
 
   about: {
     text: {
-      vi: "Mình là sinh viên ngành Kỹ thuật phần mềm tại Đại học FPT Cần Thơ. Mình học hỏi và tìm tòi để biến ý tưởng thành những sản phẩm web chạy thực tế, với sự hỗ trợ của AI trong quá trình làm việc: từ giao diện, hiệu ứng đến lưu trữ dữ liệu và triển khai trên Vercel. Bên cạnh các dự án cá nhân, mình còn tham gia đồ án F-Mentoring tại trường và không ngừng trau dồi thêm những công nghệ mới.",
+      vi: "Em là sinh viên ngành Kỹ thuật phần mềm tại Đại học FPT Cần Thơ. Em học hỏi và tìm tòi để biến ý tưởng thành những sản phẩm web chạy thực tế, với sự hỗ trợ của AI trong quá trình làm việc: từ giao diện, hiệu ứng đến lưu trữ dữ liệu và triển khai trên Vercel. Bên cạnh các dự án cá nhân, mình còn tham gia đồ án F-Mentoring tại trường và không ngừng trau dồi thêm những công nghệ mới.",
       en: "I am a Software Engineering student at FPT University Can Tho. I enjoy turning ideas into real, working web products, with AI assisting me along the way: from the interface and animations to data storage and deployment on Vercel. Besides personal projects, I took part in the F-Mentoring project at university and keep building my skills with new technologies.",
     } as L,
     objectives: {
@@ -68,6 +68,19 @@ export const cv = {
 
   experience: [
     {
+      company: "Công ty Cổ phần Công nghệ TekNix - CN Cần Thơ",
+      position: {
+        vi: "Thực tập sinh (OJT) · Phát triển web",
+        en: "On-the-Job Training Intern · Web Development",
+      } as L,
+      period: "09/2025 - 01/2026",
+      description: {
+        vi: "Hoàn thành chương trình thực tập On the job training của Đại học FPT tại TekNix, tham gia xây dựng một ứng dụng web trong môi trường làm việc thực tế.", // TODO: thêm tên sản phẩm, vai trò, đầu việc cụ thể
+        en: "Completed FPT University's On-the-Job Training program at TekNix, contributing to the development of a web application in a real working environment.",
+      } as L,
+      tech: ["Web development"], // TODO: thay bằng công nghệ bạn thực sự dùng khi thực tập
+    },
+    {
       company: "FPT University · EXE Project",
       position: {
         vi: "Thành viên nhóm đồ án F-Mentoring",
@@ -88,7 +101,10 @@ export const cv = {
       items: ["React", "TypeScript", "Tailwind CSS", "Framer Motion", "Vite"],
     },
     {
-      category: { vi: "Backend & Cơ sở dữ liệu", en: "Backend & Database" } as L,
+      category: {
+        vi: "Backend & Cơ sở dữ liệu",
+        en: "Backend & Database",
+      } as L,
       items: ["Supabase", "PostgreSQL", "Row Level Security"],
     },
     {
@@ -121,16 +137,31 @@ export const cv = {
         en: "Sole developer (frontend, database, deployment)",
       } as L,
       features: [
-        { vi: "Ôn trắc nghiệm kèm khung kiến thức tóm tắt bên cạnh", en: "Multiple-choice practice with a side knowledge summary panel" },
-        { vi: "Thi viết, lưu bài lên Supabase và tính vào thành tích", en: "Written exams saved to Supabase and counted toward achievements" },
-        { vi: "Đăng ký, đăng nhập bằng email hoặc Google, phân quyền admin", en: "Sign-up and login via email or Google, with an admin role" },
-        { vi: "Admin thêm môn học, câu hỏi, ghi chú và dán ảnh vào đề", en: "Admin can add subjects, questions and notes, and paste images into questions" },
-        { vi: "Câu hỏi bất ngờ có thưởng điểm và huy hiệu", en: "Surprise questions with bonus points and badges" },
+        {
+          vi: "Ôn trắc nghiệm kèm khung kiến thức tóm tắt bên cạnh",
+          en: "Multiple-choice practice with a side knowledge summary panel",
+        },
+        {
+          vi: "Thi viết, lưu bài lên Supabase và tính vào thành tích",
+          en: "Written exams saved to Supabase and counted toward achievements",
+        },
+        {
+          vi: "Đăng ký, đăng nhập bằng email hoặc Google, phân quyền admin",
+          en: "Sign-up and login via email or Google, with an admin role",
+        },
+        {
+          vi: "Admin thêm môn học, câu hỏi, ghi chú và dán ảnh vào đề",
+          en: "Admin can add subjects, questions and notes, and paste images into questions",
+        },
+        {
+          vi: "Câu hỏi bất ngờ có thưởng điểm và huy hiệu",
+          en: "Surprise questions with bonus points and badges",
+        },
       ] as L[],
       tech: ["React", "TypeScript", "Tailwind CSS", "Supabase"],
       github: "https://github.com/TruonTran/lean_quiz",
       demo: "",
-      thumbnail: "",
+      thumbnail: "/projects/quiz_web.png",
       status: { vi: "Đang phát triển", en: "In progress" } as L,
     },
     {
@@ -144,14 +175,43 @@ export const cv = {
         en: "Team member, responsible for presenting traction, the demo and the B2B direction",
       } as L,
       features: [
-        { vi: "Luồng riêng cho sinh viên, mentor và giảng viên", en: "Separate flows for students, mentors and lecturers" },
-        { vi: "Phân tích số liệu sử dụng thực tế", en: "Analysis of real usage data" },
+        {
+          vi: "Luồng riêng cho sinh viên, mentor và giảng viên",
+          en: "Separate flows for students, mentors and lecturers",
+        },
+        {
+          vi: "Phân tích số liệu sử dụng thực tế",
+          en: "Analysis of real usage data",
+        },
       ] as L[],
       tech: ["React", "Team project"],
       github: "",
       demo: "https://fptmentor.site",
-      thumbnail: "",
+      thumbnail: "/projects/f-mentoring.png",
       status: { vi: "Hoàn thành", en: "Completed" } as L,
+    },
+  ],
+
+  certificates: [
+    {
+      name: {
+        vi: "On the Job Training (OJT)",
+        en: "On the Job Training (OJT)",
+      } as L,
+      issuer: "Trường Đại học FPT · TekNix Cần Thơ",
+      date: "03/2026",
+      image: "/certs/ojt-teknix.png",
+      file: "/certs/ojt-teknix.pdf",
+    },
+    {
+      name: {
+        vi: "Academic Preparatory English · Level 6 (Summit 2)",
+        en: "Academic Preparatory English · Level 6 (Summit 2)",
+      } as L,
+      issuer: "Trường Đại học FPT · Cơ sở Cần Thơ",
+      date: "11/2023",
+      image: "/certs/english-level6.png",
+      file: "/certs/english-level6.pdf",
     },
   ],
 };

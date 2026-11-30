@@ -8,6 +8,7 @@ const ids = [
   "experience",
   "skills",
   "projects",
+  "certificates",
   "contact",
 ] as const;
 
