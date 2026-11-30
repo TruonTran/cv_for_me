@@ -60,7 +60,7 @@ export const cv = {
       period: "2022 - 2026", // TODO: sửa đúng năm nhập học - tốt nghiệp của bạn
       gpa: "",
       note: {
-        vi: "Các môn đã và đang học gồm Lập trình di động (PRM393), Kinh tế chính trị Mác – Lênin, Chủ nghĩa xã hội khoa học, Lịch sử Đảng và đồ án EXE.",
+        vi: "Các môn đã và đang học gồm Lập trình di động, ngôn ngữ c, java, react và next.js,....",
         en: "Coursework includes Mobile Programming (PRM393), Marxist-Leninist Political Economy, Scientific Socialism, History of the Communist Party of Vietnam, and the EXE project.",
       } as L,
     },
